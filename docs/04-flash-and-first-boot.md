@@ -150,8 +150,11 @@ Example for CN15 on the 8X:
 fw_setenv bootconf_extra mt7988a-bananapi-bpi-r4-pro-cn15#mt7988a-bananapi-bpi-r4-pro-cn14#mt7988a-bananapi-bpi-r4-pro-8x-lan-sfp#mt7988a-bananapi-bpi-r4-pro-8x-wan-sfp
 ```
 
-This uses `uboot-envtools`, which is included in the provided configs. From
-the U-Boot console the same change is:
+This uses `uboot-envtools`, which is included in the provided configs. It
+works when OpenWrt runs from SPI-NAND or eMMC. When you boot from microSD, the
+environment may not be readable: use the U-Boot console instead.
+
+From the U-Boot console the same change is:
 
 ```
 setenv bootconf_extra <new list>
