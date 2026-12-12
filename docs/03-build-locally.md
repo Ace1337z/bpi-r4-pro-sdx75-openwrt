@@ -47,7 +47,7 @@ sudo pacman -S --needed base-devel ccache clang elfutils flex bison \
   unzip wget zlib file libxslt
 ```
 
-Then check the host:
+After the OpenWrt source is available (section 3.3 or 3.4), check the host:
 
 ```bash
 cd openwrt

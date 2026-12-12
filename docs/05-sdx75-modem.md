@@ -172,11 +172,18 @@ lsusb
 dmesg | grep -i -E "usb|qmi|mbim|option"
 ```
 
-Install the fallback tools:
+Install the fallback tools. OpenWrt 24.10 and older use `opkg`; newer
+snapshots may use `apk`:
 
 ```bash
+# opkg
 opkg update
 opkg install uqmi umbim kmod-usb-net-qmi-wwan kmod-usb-net-cdc-mbim \
+  kmod-usb-serial-option usbutils
+
+# apk (snapshot)
+apk update
+apk add uqmi umbim kmod-usb-net-qmi-wwan kmod-usb-net-cdc-mbim \
   kmod-usb-serial-option usbutils
 ```
 

@@ -7,7 +7,7 @@ echo "===== PCI devices ====="
 if command -v lspci >/dev/null 2>&1; then
 	lspci -nn 2>/dev/null | grep -i -E "17cb|qualcomm" || echo "No Qualcomm PCI device found"
 else
-	echo "lspci not installed (opkg install pciutils)"
+	echo "lspci not installed (install pciutils)"
 fi
 
 echo
@@ -29,7 +29,7 @@ if command -v mmcli >/dev/null 2>&1; then
 		mmcli -m "${m}" 2>&1 | head -n 45
 	done
 else
-	echo "mmcli not installed (opkg install modemmanager)"
+	echo "mmcli not installed (install modemmanager)"
 fi
 
 echo
@@ -37,7 +37,7 @@ echo "===== U-Boot slot overlay ====="
 if command -v fw_printenv >/dev/null 2>&1; then
 	fw_printenv bootconf_extra 2>/dev/null || echo "bootconf_extra not readable"
 else
-	echo "fw_printenv not installed (opkg install uboot-envtools)"
+	echo "fw_printenv not installed (install uboot-envtools)"
 fi
 
 echo
