@@ -1,0 +1,11 @@
+#!/bin/sh
+# First-boot setup for the SDX75 modem stack.
+# This script runs once, then OpenWrt deletes it from /etc/uci-defaults.
+
+# Start ModemManager on every boot.
+/etc/init.d/modemmanager enable
+
+# Make sure the WWAN interface can come up without a manual hotplug event.
+/etc/init.d/modemmanager restart
+
+exit 0

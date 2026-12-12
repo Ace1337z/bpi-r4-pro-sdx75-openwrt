@@ -1,0 +1,8 @@
+# OpenWrt source tree and build output
+openwrt/
+.ccache/
+*.log
+
+# Editor and OS files
+.DS_Store
+*.swp
