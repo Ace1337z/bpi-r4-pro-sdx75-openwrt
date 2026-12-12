@@ -56,8 +56,9 @@ docs/                         the step-by-step guide
 - B-key slots (CN15 on PCIe2, CN18 on PCIe3) share the PCIe lane with the
   M-key NVMe slots (CN13, CN14). You choose which one is active with a
   device-tree overlay at boot.
-- Modem packages: `kmod-mhi-pci-generic`, `modemmanager`,
-  `luci-proto-modemmanager`, `pciutils`, `usbutils`.
+- Modem packages: `kmod-mhi-pci-generic`, `kmod-mhi-wwan-ctrl`,
+  `kmod-mhi-wwan-mbim`, `modemmanager`, `luci-proto-modemmanager`,
+  `pciutils`, `usbutils`.
 
 ## Warning
 

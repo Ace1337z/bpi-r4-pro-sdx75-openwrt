@@ -12,7 +12,7 @@ The BPI-R4 Pro is a MediaTek MT7988A (Filogic 880) router board from Banana Pi.
 | SoC | MT7988A, 4x Cortex-A73 @1.8 GHz | same |
 | RAM | 8 GB DDR4 | 4 GB DDR4 |
 | Storage | 256 MB SPI-NAND, 8 GB eMMC, microSD | same |
-| WAN/LAN | 2x 10G (RJ45/SFP+ combo), 4x 2.5G, 1x 1G | 1x 2.5G combo WAN, LAN set |
+| WAN/LAN | 2x 10G RJ45/SFP+ combo, 4x 2.5G RJ45, 1x 1G RJ45 | port mix differs by variant; check the Banana Pi product page |
 
 Both variants have:
 
@@ -93,6 +93,9 @@ OpenWrt provides the needed kernel modules:
 
 - `kmod-mhi-bus` (MHI bus core)
 - `kmod-mhi-pci-generic` (MHI PCI controller driver, depends on `kmod-mhi-bus`)
+- `kmod-mhi-wwan-ctrl` (WWAN control ports)
+- `kmod-mhi-wwan-mbim` (MBIM over MHI)
+- `kmod-mhi-net` (MHI network interface)
 
 So you do not need to patch the kernel for the modem. You only need the right
 packages and the right slot overlay.

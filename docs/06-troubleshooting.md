@@ -208,7 +208,8 @@ mmcli -m 0 --signal-get
 - Check antennas.
 - Check the band support of the module against your carrier.
 - Check that the SIM has service.
-- Try a manual network selection in LuCI or with `mmcli -m 0 --set-current-capabilities`.
+- Try a manual network selection in LuCI, or check `mmcli --help` for the
+  modem mode options.
 
 ### Connection fails
 

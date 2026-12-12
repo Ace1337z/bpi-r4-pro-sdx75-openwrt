@@ -242,6 +242,9 @@ OpenWrt packages the needed modules:
 
 - `kmod-mhi-bus`
 - `kmod-mhi-pci-generic`
+- `kmod-mhi-wwan-ctrl`
+- `kmod-mhi-wwan-mbim`
+- `kmod-mhi-net`
 
 You do not need to patch the kernel for the modem. You need the right slot
 overlay, the modules, and ModemManager.
