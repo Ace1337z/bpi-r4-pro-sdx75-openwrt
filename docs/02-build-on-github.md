@@ -100,8 +100,8 @@ expire with the artifact:
 3. Download the image files for your board.
 
 The release contains the same files as the artifact, for both boards. The
-`config.buildinfo` files are renamed with the board name so they do not
-collide.
+`config.buildinfo` and `openwrt-mediatek-filogic.manifest` files are renamed
+with the board name so they do not collide.
 
 ## 2.3 How the workflow works
 

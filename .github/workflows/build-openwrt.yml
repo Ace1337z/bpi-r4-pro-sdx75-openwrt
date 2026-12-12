@@ -123,6 +123,7 @@ jobs:
             openwrt/bin/targets/mediatek/filogic/*.img.gz
             openwrt/bin/targets/mediatek/filogic/*.itb
             openwrt/bin/targets/mediatek/filogic/*.bin
+            openwrt/bin/targets/mediatek/filogic/*.fip
             openwrt/bin/targets/mediatek/filogic/*.manifest
             openwrt/bin/targets/mediatek/filogic/config.buildinfo
 
@@ -154,7 +155,8 @@ jobs:
             for f in "${dir}"*; do
               name="$(basename "${f}")"
               case "${name}" in
-                config.buildinfo) cp "${f}" "release/${board}-${name}" ;;
+                config.buildinfo|openwrt-mediatek-filogic.manifest)
+                  cp "${f}" "release/${board}-${name}" ;;
                 *) cp "${f}" "release/${name}" ;;
               esac
             done
