@@ -90,6 +90,19 @@ The ZIP contains the images for that board, including:
 Artifacts expire after 30 days by default. Download them, or increase
 retention in the workflow (`retention-days`).
 
+### Step 6: Get the release
+
+A successful build also publishes a GitHub Release, so the firmware does not
+expire with the artifact:
+
+1. Open **Releases** on the repository page.
+2. Pick the newest tag, `snapshot-YYYYMMDD-<run-number>`.
+3. Download the image files for your board.
+
+The release contains the same files as the artifact, for both boards. The
+`config.buildinfo` files are renamed with the board name so they do not
+collide.
+
 ## 2.3 How the workflow works
 
 1. Frees disk space and adds swap. A full OpenWrt build needs about 25 GB.
@@ -101,6 +114,7 @@ retention in the workflow (`retention-days`).
 6. Copies the `files/` overlay into the image.
 7. Downloads all sources, then builds with all CPU cores.
 8. Uploads the images, and uploads the build log if the build fails.
+9. Publishes a GitHub Release with the images from both boards.
 
 ## 2.4 Pinning the OpenWrt version
 

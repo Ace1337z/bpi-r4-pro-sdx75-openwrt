@@ -33,7 +33,7 @@ you can build the firmware in the cloud.
 2. Pick your board config in `configs/` (`bpi-r4-pro-8x-sdx75.config` or
    `bpi-r4-pro-4e-sdx75.config`) and add any extra packages.
 3. Push. The workflow `.github/workflows/build-openwrt.yml` builds both boards.
-4. Download the artifacts from the workflow run.
+4. Download the images from the workflow artifacts or the GitHub Release.
 5. Flash the SD card image, then install to eMMC/NVMe as described in
    [docs/04-flash-and-first-boot.md](docs/04-flash-and-first-boot.md).
 
